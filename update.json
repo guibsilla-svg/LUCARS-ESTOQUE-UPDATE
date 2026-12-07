@@ -1,6 +1,6 @@
 {
-  "versionCode": 14,
-  "versionName": "2.0.2",
-  "apkUrl": "https://github.com/guibsilla-svg/LUCARS-ESTOQUE-UPDATE/releases/latest/download/app-release.apk",
-  "releaseNotes": "Correção do seletor de modelos: agora exibe apenas nomes comerciais, sem versões e motorizações. Anos de fabricação e modelo aparecem antes da versão. Atualização automática integrada ao aplicativo."
+  "versionCode": 15,
+  "versionName": "2.0.3",
+  "apkUrl": "https://github.com/guibsilla-svg/LUCARS-ESTOQUE-UPDATE/releases/download/v2.0.3/app-release.apk",
+  "releaseNotes": "Correção do carregamento das versões pela tabela FIPE no Android, seguindo o mesmo fluxo já utilizado na versão web. Mantém os nomes comerciais dos modelos e a seleção de ano-modelo."
 }
