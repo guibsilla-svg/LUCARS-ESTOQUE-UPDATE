@@ -1,6 +1,6 @@
 {
-  "versionCode": 15,
-  "versionName": "2.0.3",
-  "apkUrl": "https://github.com/guibsilla-svg/LUCARS-ESTOQUE-UPDATE/releases/download/v2.0.3/app-release.apk",
-  "releaseNotes": "Correção do carregamento das versões pela tabela FIPE no Android, seguindo o mesmo fluxo já utilizado na versão web. Mantém os nomes comerciais dos modelos e a seleção de ano-modelo."
+  "versionCode": 16,
+  "versionName": "2.0.4",
+  "apkUrl": "https://github.com/guibsilla-svg/LUCARS-ESTOQUE-UPDATE/releases/download/v2.0.4/app-release.apk",
+  "releaseNotes": "Unificação do catálogo de marcas e modelos com a versão web; consulta de versões pela mesma sequência de códigos e fichas da FIPE; proteção de ações e sincronizações Android contra falhas não tratadas; restauração do logo original no Android e na web; reorganização da web com catálogo na página inicial e funções separadas em abas."
 }
